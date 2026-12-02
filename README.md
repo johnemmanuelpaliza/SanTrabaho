@@ -9,9 +9,9 @@ https://santrabaho.freepage.cc/?i=3
 
 ## Screenshots
 
-![Landing Page](docs/screenshots/home.png)
-![Job Listings](docs/screenshots/job-listings.png)
-![Admin dashboard](docs/screenshots/admin-dashboard.png)
+![Landing Page](docs/screenshots/home.PNG)
+![Job Listings](docs/screenshots/job-listings.PNG)
+![Admin dashboard](docs/screenshots/admin-dashboard.PNG)
 
 ## Features
 
