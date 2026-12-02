@@ -22,8 +22,6 @@ https://santrabaho.freepage.cc/?i=3
 - Labor Market Information (LMI) reports with charts
 - Google sign-in (OAuth2)
 
-[Dagdagan o bawasan ayon sa totoong features ng system]
-
 ## Tech Stack
 
 | Category | Technologies |
